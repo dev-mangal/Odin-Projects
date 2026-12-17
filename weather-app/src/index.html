@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <body class="theme-default">
+    <main class="app">
+      <header class="app-header">
+        <h1>Weather</h1>
+
+        <form id="search-form" class="search-form">
+          <label for="location-input" class="visually-hidden">Location</label>
+          <input
+            type="text"
+            id="location-input"
+            name="location"
+            placeholder="Search a city, e.g. Melbourne"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <button type="button" id="unit-toggle" class="unit-toggle">
+          Show °C
+        </button>
+      </header>
+
+      <p id="error-message" class="error-message" hidden></p>
+
+      <div id="loading" class="loading" hidden>
+        <div class="spinner"></div>
+        <p>Fetching the weather...</p>
+      </div>
+
+      <section id="current-weather" class="current-weather" hidden></section>
+
+      <section id="forecast" class="forecast" hidden></section>
+    </main>
+
+    <footer class="attribution">
+      Weather data by
+      <a href="https://www.visualcrossing.com/" target="_blank" rel="noopener">
+        Visual Crossing Weather
+      </a>
+    </footer>
+  </body>
+</html>
