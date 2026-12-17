@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todo List</title>
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <h1>Projects</h1>
+      <ul id="project-list"></ul>
+      <form id="new-project-form">
+        <input id="new-project-name" placeholder="New project" required>
+        <button type="submit">Add</button>
+      </form>
+    </aside>
+
+    <main>
+      <h2 id="project-title"></h2>
+      <form id="new-todo-form">
+        <input id="new-todo-title" placeholder="New todo" required>
+        <input id="new-todo-due-date" type="date">
+        <select id="new-todo-project"></select>
+        <select id="new-todo-priority">
+          <option value="low">low</option>
+          <option value="medium" selected>medium</option>
+          <option value="high">high</option>
+        </select>
+        <button type="submit">Add todo</button>
+      </form>
+      <ul id="todo-list"></ul>
+    </main>
+  </div>
+</body>
+</html>

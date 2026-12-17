@@ -1,0 +1,17 @@
+# installed packages - anyone can get these back with npm install
+node_modules/
+
+# build output - made by npm run build
+dist/
+build/
+
+# secrets / local settings
+.env
+.env.local
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# not part of this repo
+react-examples/
